@@ -2370,6 +2370,36 @@
       "tasa": 14.8,
       "tweet_url": "https://x.com/NFL_Stats/status/2128610981584814328",
       "ventana_h": 2
+    },
+    {
+      "at": "2026-12-04T03:00:26.999451+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1544209607765597",
+      "id": "2128676162956329428",
+      "image_url": "https://pbs.twimg.com/media/HYqTr_8WgAAo_MX.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "0e3a2163676dd9c4",
+      "publica_en": "2026-12-04T03:30:26.999451+00:00",
+      "retweets": 4,
+      "score": 11.546,
+      "tasa": 383.9,
+      "tweet_url": "https://x.com/SleeperNFL/status/2128676162956329428",
+      "ventana_h": 1
+    },
+    {
+      "at": "2026-12-04T03:00:26.999451+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1544209707765587",
+      "id": "2128681961694876149",
+      "image_url": "https://pbs.twimg.com/media/HYqY9kpa0AA9pey.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "50d80f0fe5e0263f",
+      "publica_en": "2026-12-04T04:54:26.999451+00:00",
+      "retweets": 6,
+      "score": 8.482,
+      "tasa": 282.0,
+      "tweet_url": "https://x.com/SleeperNFL/status/2128681961694876149",
+      "ventana_h": 1
     }
   ]
 }
