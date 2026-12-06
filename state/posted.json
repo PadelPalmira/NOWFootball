@@ -2640,6 +2640,21 @@
       "tasa": 13850.0,
       "tweet_url": "https://x.com/AdamSchefter/status/2129630212174262534",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-06T21:00:29.767506+00:00",
+      "author": "NFL_DovKleiman",
+      "fb_post_id": "100393491469174_1547355957450962",
+      "id": "2129680569915068513",
+      "image_url": "https://pbs.twimg.com/media/HY4lLeiWUAA6Jr9.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "1ab56d6a63559c14",
+      "publica_en": "2026-12-06T21:21:29.767506+00:00",
+      "retweets": 3,
+      "score": 8.488,
+      "tasa": 184.0,
+      "tweet_url": "https://x.com/NFL_DovKleiman/status/2129680569915068513",
+      "ventana_h": 1
     }
   ]
 }
