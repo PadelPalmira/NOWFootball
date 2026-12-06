@@ -2595,6 +2595,21 @@
       "tasa": 11278.0,
       "tweet_url": "https://x.com/AdamSchefter/status/2129586344787685657",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-06T17:00:22.802227+00:00",
+      "author": "AdamSchefter",
+      "fb_post_id": "100393491469174_1547156380804253",
+      "id": "2129615271736533462",
+      "image_url": "https://pbs.twimg.com/media/HY3pzXcWIAApH4f.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "5a85b6073f187313",
+      "publica_en": "2026-12-06T17:30:22.802227+00:00",
+      "retweets": 63,
+      "score": 2.677,
+      "tasa": 2256.0,
+      "tweet_url": "https://x.com/AdamSchefter/status/2129615271736533462",
+      "ventana_h": 1
     }
   ]
 }
