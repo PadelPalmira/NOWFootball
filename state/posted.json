@@ -2805,6 +2805,21 @@
       "tasa": 4691.4,
       "tweet_url": "https://x.com/AdamSchefter/status/2130016680143360293",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-07T23:00:25.769859+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1548580917328466",
+      "id": "2130047615849107463",
+      "image_url": "https://pbs.twimg.com/media/HY9zBLZaQAA594U.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "5e8d78620e3171f2",
+      "publica_en": "2026-12-07T23:30:25.769859+00:00",
+      "retweets": 17,
+      "score": 95.924,
+      "tasa": 518.0,
+      "tweet_url": "https://x.com/SleeperNFL/status/2130047615849107463",
+      "ventana_h": 2
     }
   ]
 }
