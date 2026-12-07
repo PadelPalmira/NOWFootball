@@ -2715,6 +2715,21 @@
       "tasa": 268.0,
       "tweet_url": "https://x.com/SleeperNFL/status/2129736107223101502",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-07T05:00:29.255847+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1547688230751068",
+      "id": "2129791050344804562",
+      "image_url": "https://pbs.twimg.com/media/HY6JrFzbgAA2Jyr.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "50d00f0f2f6d2727",
+      "publica_en": "2026-12-07T05:32:29.255847+00:00",
+      "retweets": 16,
+      "score": 45.064,
+      "tasa": 337.7,
+      "tweet_url": "https://x.com/SleeperNFL/status/2129791050344804562",
+      "ventana_h": 1
     }
   ]
 }
