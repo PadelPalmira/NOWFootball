@@ -3030,6 +3030,36 @@
       "tasa": 68.5,
       "tweet_url": "https://x.com/NFL_DovKleiman/status/2130713913767641433",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-09T23:00:25.388669+00:00",
+      "author": "AdamSchefter",
+      "fb_post_id": "100393491469174_1550842013769023",
+      "id": "2130782109635645637",
+      "image_url": "https://pbs.twimg.com/media/HZIPCRuW4AA7v7C.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "66ed19229966d253",
+      "publica_en": "2026-12-09T23:21:25.388669+00:00",
+      "retweets": 146,
+      "score": 5.197,
+      "tasa": 2271.2,
+      "tweet_url": "https://x.com/AdamSchefter/status/2130782109635645637",
+      "ventana_h": 2
+    },
+    {
+      "at": "2026-12-09T23:00:25.388669+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1550842100435681",
+      "id": "2130786027141058884",
+      "image_url": "https://pbs.twimg.com/media/HZDqyYJbYAAtTgx.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "478356cbd2c21b3c",
+      "publica_en": "2026-12-10T00:31:25.388669+00:00",
+      "retweets": 3,
+      "score": 2.24,
+      "tasa": 27.5,
+      "tweet_url": "https://x.com/SleeperNFL/status/2130786027141058884",
+      "ventana_h": 1
     }
   ]
 }
