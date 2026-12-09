@@ -3015,6 +3015,21 @@
       "tasa": 31.3,
       "tweet_url": "https://x.com/SleeperNFL/status/2130696155256516881",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-09T18:00:26.534779+00:00",
+      "author": "NFL_DovKleiman",
+      "fb_post_id": "100393491469174_1550636157122942",
+      "id": "2130713913767641433",
+      "image_url": "https://pbs.twimg.com/media/HZHRA0GXcAATvT8.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "3285cf3c3663914e",
+      "publica_en": "2026-12-09T19:47:27.751622+00:00",
+      "retweets": 1,
+      "score": 3.177,
+      "tasa": 68.5,
+      "tweet_url": "https://x.com/NFL_DovKleiman/status/2130713913767641433",
+      "ventana_h": 1
     }
   ]
 }
