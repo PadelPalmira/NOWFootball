@@ -3090,6 +3090,21 @@
       "tasa": 42.7,
       "tweet_url": "https://x.com/NFL_Stats/status/2131043258080084248",
       "ventana_h": 2
+    },
+    {
+      "at": "2026-12-10T18:00:26.101337+00:00",
+      "author": "NFL_DovKleiman",
+      "fb_post_id": "100393491469174_1551725343680690",
+      "id": "2131085082698063891",
+      "image_url": "https://pbs.twimg.com/media/HZMiloMXwAEr3UH.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "0b5c6fa57043b398",
+      "publica_en": "2026-12-10T18:25:26.101337+00:00",
+      "retweets": 3,
+      "score": 3.841,
+      "tasa": 50.0,
+      "tweet_url": "https://x.com/NFL_DovKleiman/status/2131085082698063891",
+      "ventana_h": 1
     }
   ]
 }
