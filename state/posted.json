@@ -3060,6 +3060,21 @@
       "tasa": 27.5,
       "tweet_url": "https://x.com/SleeperNFL/status/2130786027141058884",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-10T15:00:26.606718+00:00",
+      "author": "AdamSchefter",
+      "fb_post_id": "100393491469174_1551549737031584",
+      "id": "2130996338057724209",
+      "image_url": "https://pbs.twimg.com/media/HZLQyzjXcAAPZgh.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "451b2ccaa33d3b4a",
+      "publica_en": "2026-12-10T15:32:26.606718+00:00",
+      "retweets": 184,
+      "score": 8.858,
+      "tasa": 1284.2,
+      "tweet_url": "https://x.com/AdamSchefter/status/2130996338057724209",
+      "ventana_h": 4
     }
   ]
 }
