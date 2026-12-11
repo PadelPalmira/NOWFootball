@@ -3180,6 +3180,29 @@
       "tasa": 160.0,
       "tweet_url": "https://x.com/SleeperNFL/status/2131172365799510335",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-11T03:00:28.143109+00:00",
+      "author": "SleeperNFL",
+      "id": "2131215377690681389",
+      "image_url": "https://pbs.twimg.com/media/HZOZF4EawAAVIxb.jpg?format=jpg&name=large",
+      "phash": "50d01f0fece0272f",
+      "skipped": "duplicada"
+    },
+    {
+      "at": "2026-12-11T03:00:28.143109+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1552099140309977",
+      "id": "2131207522539454523",
+      "image_url": "https://pbs.twimg.com/media/HZOR8qFa0AALeR7.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "49251f0c7bc61d3c",
+      "publica_en": "2026-12-11T03:20:28.143109+00:00",
+      "retweets": 10,
+      "score": 9.221,
+      "tasa": 221.9,
+      "tweet_url": "https://x.com/SleeperNFL/status/2131207522539454523",
+      "ventana_h": 1
     }
   ]
 }
