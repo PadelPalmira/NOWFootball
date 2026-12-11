@@ -3203,6 +3203,14 @@
       "tasa": 221.9,
       "tweet_url": "https://x.com/SleeperNFL/status/2131207522539454523",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-11T05:00:24.367121+00:00",
+      "author": "SleeperNFL",
+      "id": "2131242783377948911",
+      "image_url": "https://pbs.twimg.com/media/HZOyBD3a8AA6iDh.jpg?format=jpg&name=large",
+      "phash": "70d00f0f2ec42f1f",
+      "skipped": "duplicada"
     }
   ]
 }
