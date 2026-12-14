@@ -3648,6 +3648,36 @@
       "tasa": 66.7,
       "tweet_url": "https://x.com/SleeperNFL/status/2132558698744881391",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-14T23:00:25.862731+00:00",
+      "author": "NFL_Stats",
+      "fb_post_id": "100393491469174_1556318936554664",
+      "id": "2132581896907575424",
+      "image_url": "https://pbs.twimg.com/media/HZgA533XsAADFYG.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "46d82d8df8861676",
+      "publica_en": "2026-12-14T23:25:25.862731+00:00",
+      "retweets": 5,
+      "score": 5.684,
+      "tasa": 37.5,
+      "tweet_url": "https://x.com/NFL_Stats/status/2132581896907575424",
+      "ventana_h": 2
+    },
+    {
+      "at": "2026-12-14T23:00:25.862731+00:00",
+      "author": "NFL_DovKleiman",
+      "fb_post_id": "100393491469174_1556319036554654",
+      "id": "2132590048810045585",
+      "image_url": "https://pbs.twimg.com/media/HZh7TL3XkAAaaaI.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "3e8065659788eb3a",
+      "publica_en": "2026-12-15T00:41:25.862731+00:00",
+      "retweets": 18,
+      "score": 3.599,
+      "tasa": 225.9,
+      "tweet_url": "https://x.com/NFL_DovKleiman/status/2132590048810045585",
+      "ventana_h": 2
     }
   ]
 }
