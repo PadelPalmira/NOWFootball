@@ -3489,6 +3489,60 @@
       "tasa": 110.0,
       "tweet_url": "https://x.com/SleeperNFL/status/2132246492291424536",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-14T01:00:32.797844+00:00",
+      "author": "AdamSchefter",
+      "fb_post_id": "100393491469174_1555327203320504",
+      "id": "2132269692509364327",
+      "image_url": "https://pbs.twimg.com/media/HZdX-8AXcAAUDlY.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "70e3860c3b9f1bc1",
+      "publica_en": "2026-12-14T01:26:32.797844+00:00",
+      "retweets": 389,
+      "score": 27.584,
+      "tasa": 8359.8,
+      "tweet_url": "https://x.com/AdamSchefter/status/2132269692509364327",
+      "ventana_h": 1
+    },
+    {
+      "at": "2026-12-14T01:00:32.797844+00:00",
+      "author": "SleeperNFL",
+      "id": "2132268876377600340",
+      "image_url": "https://pbs.twimg.com/media/HZdXPlDbAAATOYY.jpg?format=jpg&name=large",
+      "phash": "70f0180f6f4f0e2e",
+      "skipped": "duplicada"
+    },
+    {
+      "at": "2026-12-14T01:00:32.797844+00:00",
+      "author": "SleeperNFL",
+      "id": "2132269618786095352",
+      "image_url": "https://pbs.twimg.com/media/HZdX6scbwAAvdZg.jpg?format=jpg&name=large",
+      "phash": "70d0180f2fef2d07",
+      "skipped": "duplicada"
+    },
+    {
+      "at": "2026-12-14T01:00:32.797844+00:00",
+      "author": "SleeperNFL",
+      "id": "2132268163643695198",
+      "image_url": "https://pbs.twimg.com/media/HZdWi3TagAErOfB.jpg?format=jpg&name=large",
+      "phash": "738c98f0e4854f72",
+      "skipped": "duplicada"
+    },
+    {
+      "at": "2026-12-14T01:00:32.797844+00:00",
+      "author": "SleeperNFL",
+      "fb_post_id": "100393491469174_1555327459987145",
+      "id": "2132270688845406382",
+      "image_url": "https://pbs.twimg.com/media/HZdY5EwaYAA8x84.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "017a787a7a7a7a10",
+      "publica_en": "2026-12-14T02:35:32.797844+00:00",
+      "retweets": 1,
+      "score": 3.868,
+      "tasa": 59.7,
+      "tweet_url": "https://x.com/SleeperNFL/status/2132270688845406382",
+      "ventana_h": 1
     }
   ]
 }
