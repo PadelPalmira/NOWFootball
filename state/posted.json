@@ -3813,6 +3813,21 @@
       "tasa": 706.0,
       "tweet_url": "https://x.com/SleeperNFL/status/2133027353077199141",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-16T15:00:28.111783+00:00",
+      "author": "NFL_Stats",
+      "fb_post_id": "100393491469174_1558077883045436",
+      "id": "2133201982416642333",
+      "image_url": "https://pbs.twimg.com/media/HZl0oRyXcAE9_sN.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "1dd20b3dd04dfc03",
+      "publica_en": "2026-12-16T15:26:28.111783+00:00",
+      "retweets": 8,
+      "score": 20.751,
+      "tasa": 55.1,
+      "tweet_url": "https://x.com/NFL_Stats/status/2133201982416642333",
+      "ventana_h": 1
     }
   ]
 }
