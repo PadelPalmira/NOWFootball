@@ -3184,14 +3184,6 @@
     {
       "at": "2026-12-11T03:00:28.143109+00:00",
       "author": "SleeperNFL",
-      "id": "2131215377690681389",
-      "image_url": "https://pbs.twimg.com/media/HZOZF4EawAAVIxb.jpg?format=jpg&name=large",
-      "phash": "50d01f0fece0272f",
-      "skipped": "duplicada"
-    },
-    {
-      "at": "2026-12-11T03:00:28.143109+00:00",
-      "author": "SleeperNFL",
       "fb_post_id": "100393491469174_1552099140309977",
       "id": "2131207522539454523",
       "image_url": "https://pbs.twimg.com/media/HZOR8qFa0AALeR7.jpg?format=jpg&name=large",
@@ -4037,6 +4029,21 @@
       "score": 9.024,
       "tasa": 370.0,
       "tweet_url": "https://x.com/SleeperNFL/status/2133734707892539535",
+      "ventana_h": 1
+    },
+    {
+      "at": "2026-12-18T03:00:24.970078+00:00",
+      "author": "NFL_DovKleiman",
+      "fb_post_id": "100393491469174_1559636416222916",
+      "id": "2133753917414728135",
+      "image_url": "https://pbs.twimg.com/media/HZyd3nkXgAAXPDj.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "581f641d77644c6c",
+      "publica_en": "2026-12-18T03:36:24.970078+00:00",
+      "retweets": 3,
+      "score": 3.4,
+      "tasa": 104.0,
+      "tweet_url": "https://x.com/NFL_DovKleiman/status/2133753917414728135",
       "ventana_h": 1
     }
   ]
