@@ -3197,14 +3197,6 @@
       "ventana_h": 1
     },
     {
-      "at": "2026-12-11T05:00:24.367121+00:00",
-      "author": "SleeperNFL",
-      "id": "2131242783377948911",
-      "image_url": "https://pbs.twimg.com/media/HZOyBD3a8AA6iDh.jpg?format=jpg&name=large",
-      "phash": "70d00f0f2ec42f1f",
-      "skipped": "duplicada"
-    },
-    {
       "at": "2026-12-11T15:00:24.041116+00:00",
       "author": "AdamSchefter",
       "fb_post_id": "100393491469174_1552647283588496",
@@ -4045,6 +4037,36 @@
       "tasa": 104.0,
       "tweet_url": "https://x.com/NFL_DovKleiman/status/2133753917414728135",
       "ventana_h": 1
+    },
+    {
+      "at": "2026-12-18T15:00:53.503081+00:00",
+      "author": "NFL_DovKleiman",
+      "fb_post_id": "100393491469174_1560178679502023",
+      "id": "2133925500791701882",
+      "image_url": "https://pbs.twimg.com/media/HZyqi5ZW8AAZCva.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "0d78269a62b5d935",
+      "publica_en": "2026-12-18T15:25:53.503081+00:00",
+      "retweets": 2,
+      "score": 1.323,
+      "tasa": 41.1,
+      "tweet_url": "https://x.com/NFL_DovKleiman/status/2133925500791701882",
+      "ventana_h": 1
+    },
+    {
+      "at": "2026-12-18T15:00:53.503081+00:00",
+      "author": "NFL_Stats",
+      "fb_post_id": "100393491469174_1560178822835342",
+      "id": "2133623761987612885",
+      "image_url": "https://pbs.twimg.com/media/HZveTGiWEAA7RfA.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "749738098e5c6db2",
+      "publica_en": "2026-12-18T16:44:53.503081+00:00",
+      "retweets": 13,
+      "score": 6.758,
+      "tasa": 6.8,
+      "tweet_url": "https://x.com/NFL_Stats/status/2133623761987612885",
+      "ventana_h": 24
     }
   ]
 }
