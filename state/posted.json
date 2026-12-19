@@ -4172,6 +4172,21 @@
       "tasa": 328.8,
       "tweet_url": "https://x.com/AdamSchefter/status/2133994213784076300",
       "ventana_h": 24
+    },
+    {
+      "at": "2026-12-19T18:00:31.167880+00:00",
+      "author": "NFL_Stats",
+      "fb_post_id": "100393491469174_1561444346042123",
+      "id": "2134001753473306861",
+      "image_url": "https://pbs.twimg.com/media/HZqiGrYWMAAw1Bk.jpg?format=jpg&name=large",
+      "modo": "programado",
+      "phash": "4e74230ce1d3fb24",
+      "publica_en": "2026-12-19T19:55:30.309204+00:00",
+      "retweets": 14,
+      "score": 1.503,
+      "tasa": 7.1,
+      "tweet_url": "https://x.com/NFL_Stats/status/2134001753473306861",
+      "ventana_h": 24
     }
   ]
 }
